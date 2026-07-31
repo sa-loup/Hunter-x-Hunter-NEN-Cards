@@ -4,6 +4,11 @@
 
 Le joueur construit son deck, gère son énergie **Nen**, contrôle les territoires et utilise les capacités uniques de ses cartes pour prendre l'avantage sur son adversaire.
 
+
+<img width="1889" height="989" alt="image" src="https://github.com/user-attachments/assets/f75c9acb-0483-4d50-a4fc-97307760b7b5" />
+
+
+
 ---
 
 ##   Fonctionnalités
